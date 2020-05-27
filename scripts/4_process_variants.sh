@@ -133,17 +133,15 @@ elif [ $GENOME_VERSION = "hg38" ]; then
     echo "### Annotated SNPs and Indels ### - END: $(date)"
 fi
 
-if [ -f ${PROJECT}.merged.vcf.gz ]; then
-    echo -e "END: $(date)\nRuntime: $(($(date +%s)-$START_TIME)) seconds"
-    rm ${INTERVAL_VCFS_ARRAY[@]}
-    rm ${PROJECT}.*.merged.vcf.gz* ${PROJECT}.*.g.vcf.gz* 
-    rm ${PROJECT}.merged.snp.recal ${PROJECT}.merged.snp.recal.idx 
-    rm ${PROJECT}.merged.indel.recal ${PROJECT}.merged.indel.recal.idx
-    if [ $GENOME_VERSION = "hg19" ] || [ $GENOME_VERSION = "hg38" ]; then
-        rm ${PROJECT}.merged.snp_vqsr.snp_only.avinput ${PROJECT}.merged.indel_vqsr.indel_only.avinput
-    fi
-    exit 0
-else
+if [ ! -f ${PROJECT}.merged.vcf.gz ]; then
     echo "Final file ${PROJECT}.merged.vcf.gz not found. Exiting with code 1"
     exit 1
 fi
+rm ${INTERVAL_VCFS_ARRAY[@]}
+rm ${PROJECT}.*.merged.vcf.gz* ${PROJECT}.*.g.vcf.gz* 
+rm ${PROJECT}.merged.snp.recal ${PROJECT}.merged.snp.recal.idx 
+rm ${PROJECT}.merged.indel.recal ${PROJECT}.merged.indel.recal.idx
+if [ $GENOME_VERSION = "hg19" ] || [ $GENOME_VERSION = "hg38" ]; then
+    rm ${PROJECT}.merged.snp_vqsr.snp_only.avinput ${PROJECT}.merged.indel_vqsr.indel_only.avinput
+fi
+echo -e "END: $(date)\nRuntime: $(($(date +%s)-$START_TIME)) seconds"

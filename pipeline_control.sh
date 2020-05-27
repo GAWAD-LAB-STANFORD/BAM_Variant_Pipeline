@@ -162,12 +162,11 @@ GENO_JOB=$(sbatch --dependency=afterok:$CALLER_JOB --parsable --wait -e $STD_ERR
     -o $STD_ERR_OUT_DIR/%A_%a_%x.out --array=1-$JOB_COUNT ${SCRIPT_DIR}/3_compare_variants.sh \
     $PROJECT $REF_FASTA $RESULTS_DIR $DBSNP_VCF $INTERVALS_STRING)
 echo "Submitted batch job $GENO_JOB"
-if [ $(ls *.merged.vcf.gz | wc -l) -ge $(($JOB_COUNT - 1)) ]; then
-    rm ${STD_ERR_OUT_DIR}/${GENO_JOB}*3_compare_variants.out ${STD_ERR_OUT_DIR}/${GENO_JOB}*3_compare_variants.err
-else
+if [ $(ls *.merged.vcf.gz | wc -l) -lt $(($JOB_COUNT - 1)) ]; then
     echo "$(ls *.merged.vcf.gz | wc -l) merged VCF files found but expected at least $(($JOB_COUNT - 1)). Exiting with code 1"
     exit 1
 fi
+rm ${STD_ERR_OUT_DIR}/${GENO_JOB}*3_compare_variants.out ${STD_ERR_OUT_DIR}/${GENO_JOB}*3_compare_variants.err
 echo "### Combining sample gVCFs by genomic interval and genotyping ### - END: $(date)"
 
 
@@ -186,6 +185,4 @@ elif [ $SAMPLE_SET -eq 0 ]; then
         rm *.${INTERVAL}.g.vcf.gz*
     done
 fi
-
-
 echo -e "END: $(date)\nRuntime: $(($(date +%s)-$START_TIME)) seconds"
