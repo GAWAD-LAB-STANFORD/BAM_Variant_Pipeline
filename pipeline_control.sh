@@ -114,7 +114,7 @@ fi
 echo "### Indexing BAMs ### - START: $(date)"
 SAMPLES_STRING=$( IFS=$':'; echo "${SAMPLE_ARRAY[*]}" )
 JOB_COUNT=${#SAMPLE_ARRAY[@]}
-echo "Call variant jobs to run: $JOB_COUNT"
+echo "Indexing jobs to run: $JOB_COUNT"
 INDEX_JOB=$(sbatch --parsable --wait -e $STD_ERR_OUT_DIR/%A_%a_%x.err -o $STD_ERR_OUT_DIR/%A_%a_%x.out \
     --array=1-$JOB_COUNT ${SCRIPT_DIR}/1_index_bam.sh $BAM_DIR $SAMPLES_STRING)
 echo "Submitted batch job $INDEX_JOB"
