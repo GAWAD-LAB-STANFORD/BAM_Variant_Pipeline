@@ -54,10 +54,10 @@
 Will submit the pipeline_control.sh master script to run the entire pipeline. Why have an additional script instead of just submitting pipeline_control.sh directly? It makes it just a little easier for a novice Slurm user
 
 ### pipeline_control.sh
-- For each sample, a job will be run to index a BAM if not already indexed
-- For each sample and each chromosome, a job will be run to call SNPs and Indels with GATK
-- For each chromosome, a job will be run to compare and genotype the called SNPs and Indels across all samples
-- A single job will be submitted for final processing of the variants
+- **1_index_bams.sh** - For each sample, a job will be run to index a BAM if not already indexed
+- **2_call_variants.sh** - For each sample and each chromosome, a job will be run to call SNPs and Indels with GATK
+- **3_compare_variants.sh** - For each chromosome, a job will be run to compare and genotype the called SNPs and Indels across all samples
+- **4_process_variants.sh** - A single job will be submitted for final processing of the variants
     - Combining all genotyped chromosome files by GATK
     - Variant quality score recalibration by GATK
     - Separation of SNPs and Indels into separate files by GATK
