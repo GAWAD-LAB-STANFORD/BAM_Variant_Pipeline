@@ -50,6 +50,8 @@
 
 ## What It Does Exactly
 
+![Pipeline Graphic](pipeline_graphic.png)
+
 ### submit_all.sh
 Will submit the pipeline_control.sh master script to run the entire pipeline. Why have an additional script instead of just submitting pipeline_control.sh directly? It makes it just a little easier for a novice Slurm user
 

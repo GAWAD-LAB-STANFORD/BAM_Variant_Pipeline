@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 2550 1500" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;">
+    <g transform="matrix(1.07466,0,0,1.03184,11.2983,200.211)">
+        <rect x="119.818" y="112.68" width="804.602" height="181.36" style="fill:white;stroke:rgb(66,117,255);stroke-width:19.78px;"/>
+    </g>
+    <g transform="matrix(1,0,0,1,23.8811,207.634)">
+        <text x="307.384px" y="223.752px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:83.333px;">Index BAMs</text>
+    </g>
+    <g transform="matrix(1.05254,0,0,0.682206,31.7492,275.707)">
+        <rect x="924.42" y="139.658" width="759.009" height="120.996" style="fill:rgb(0,60,225);stroke:rgb(0,60,225);stroke-width:23.49px;"/>
+    </g>
+    <g transform="matrix(1,0,0,1,76.4775,220.034)">
+        <text x="988.812px" y="199.875px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;fill:white;">- scope <tspan x="1288.81px " y="199.875px ">-</tspan> bam</text>
+    </g>
+    <g transform="matrix(1,0,0,1,167.877,216.607)">
+        <text x="1667.8px" y="212.875px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;">1_index_bams.sh</text>
+    </g>
+    <g transform="matrix(1.07466,0,0,1.03184,11.2983,398.443)">
+        <rect x="119.818" y="112.68" width="804.602" height="181.36" style="fill:white;stroke:rgb(66,117,255);stroke-width:19.78px;"/>
+    </g>
+    <g transform="matrix(1,0,0,1,23.8811,405.866)">
+        <text x="298.9px" y="223.752px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:83.333px;">Call V<tspan x="515.006px 561.352px " y="223.752px 223.752px ">ar</tspan>iants</text>
+    </g>
+    <g transform="matrix(1.05254,0,0,1.17693,31.7492,404.847)">
+        <rect x="924.42" y="139.658" width="759.009" height="120.996" style="fill:rgb(0,60,225);stroke:rgb(0,60,225);stroke-width:18.66px;"/>
+    </g>
+    <g transform="matrix(1,0,0,1,76.4775,418.266)">
+        <text x="988.812px" y="199.875px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;fill:white;">- gatk <tspan x="1138.81px 1288.81px " y="199.875px 199.875px "> -</tspan> bam</text>
+        <text x="988.812px" y="270.708px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;fill:white;">- gvcf</text>
+    </g>
+    <g transform="matrix(1,0,0,1,167.877,416.743)">
+        <text x="1667.8px" y="212.875px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;">2_call_variants.sh</text>
+    </g>
+    <g transform="matrix(1.07466,0,0,1.03184,11.2983,620.362)">
+        <rect x="119.818" y="112.68" width="804.602" height="181.36" style="fill:white;stroke:rgb(66,117,255);stroke-width:19.78px;"/>
+    </g>
+    <g transform="matrix(1,0,0,1,23.8811,627.786)">
+        <text x="199.311px" y="223.752px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:83.333px;">Compare V<tspan x="614.595px 660.941px " y="223.752px 223.752px ">ar</tspan>iants</text>
+    </g>
+    <g transform="matrix(1.05254,0,0,1.2495,31.7492,616.632)">
+        <rect x="924.42" y="139.658" width="759.009" height="120.996" style="fill:rgb(0,60,225);stroke:rgb(0,60,225);stroke-width:18.03px;"/>
+    </g>
+    <g transform="matrix(1,0,0,1,76.4775,640.186)">
+        <text x="988.812px" y="199.875px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;fill:white;">- gatk <tspan x="1138.81px 1288.81px " y="199.875px 199.875px "> -</tspan> gvcf</text>
+        <text x="988.812px" y="270.708px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;fill:white;">- vcf</text>
+    </g>
+    <g transform="matrix(1,0,0,1,167.877,636.759)">
+        <text x="1667.8px" y="212.875px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;">3_compare_variants.sh</text>
+    </g>
+    <g transform="matrix(1.07466,0,0,1.03184,11.2983,855.926)">
+        <rect x="119.818" y="112.68" width="804.602" height="181.36" style="fill:white;stroke:rgb(66,117,255);stroke-width:19.78px;"/>
+    </g>
+    <g transform="matrix(1,0,0,1,23.8811,863.35)">
+        <text x="220.165px" y="223.752px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:83.333px;">Process V<tspan x="593.741px 640.087px " y="223.752px 223.752px ">ar</tspan>iants</text>
+    </g>
+    <g transform="matrix(1.05254,0,0,1.29611,31.7492,845.686)">
+        <rect x="924.42" y="139.658" width="759.009" height="120.996" style="fill:rgb(0,60,225);stroke:rgb(0,60,225);stroke-width:17.65px;"/>
+    </g>
+    <g transform="matrix(1,0,0,1,76.4775,875.75)">
+        <text x="988.812px" y="199.875px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;fill:white;">- gatk <tspan x="1138.81px 1288.81px " y="199.875px 199.875px "> -</tspan> annovar</text>
+        <text x="988.812px" y="270.708px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;fill:white;">- vcf</text>
+    </g>
+    <g transform="matrix(1,0,0,1,167.877,872.323)">
+        <text x="1667.8px" y="212.875px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:50px;">4_process_variants.sh</text>
+    </g>
+</svg>
