@@ -106,12 +106,12 @@ echo "### Extracting SNPs and Indels ### - END: $(date)"
 
 if [ $GENOME_VERSION = "hg19" ]; then
     echo "### Annotated SNPs and Indels ### - START: $(date)"
-    perl ${ANNOVAR_DIR}/table_annovar.pl ${PROJECT}.merged.snp_vqsr.snp_only.vcf.gz -vcfinput  -operation g,f,f,f,f \
+    perl ${ANNOVAR_DIR}/table_annovar.pl ${PROJECT}.merged.snp_vqsr.snp_only.vcf.gz -vcfinput  -operation g,f,f,f \
         ${ANNOVAR_DIR}/humandb -buildver hg19 -out ${PROJECT}.merged.snp_vqsr.snp_only -nastring . -remove \
-        -protocol refGene,dbnsfp35c,clinvar_20190305,cosmic90_coding,cosmic90_noncoding
-    perl ${ANNOVAR_DIR}/table_annovar.pl ${PROJECT}.merged.indel_vqsr.indel_only.vcf.gz -vcfinput -operation g,f,f,f,f \
+        -protocol refGene,dbnsfp35c,clinvar_20190305,gnomad211_genome
+    perl ${ANNOVAR_DIR}/table_annovar.pl ${PROJECT}.merged.indel_vqsr.indel_only.vcf.gz -vcfinput -operation g,f,f,f \
         ${ANNOVAR_DIR}/humandb -buildver hg19 -out ${PROJECT}.merged.indel_vqsr.indel_only -nastring . -remove \
-        -protocol refGene,dbnsfp35c,clinvar_20190305,cosmic90_coding,cosmic90_noncoding
+        -protocol refGene,dbnsfp35c,clinvar_20190305,gnomad211_genome
     echo "### Annotated SNPs and Indels ### - END: $(date)"
 elif [ $GENOME_VERSION = "hg38" ]; then
     echo "### Annotated SNPs and Indels ### - START: $(date)"
