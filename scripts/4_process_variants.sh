@@ -106,21 +106,21 @@ echo "### Extracting SNPs and Indels ### - END: $(date)"
 
 if [ $GENOME_VERSION = "hg19" ]; then
     echo "### Annotated SNPs and Indels ### - START: $(date)"
-    perl ${ANNOVAR_DIR}/table_annovar.pl ${PROJECT}.merged.snp_vqsr.snp_only.vcf.gz -vcfinput -operation g,f,f,f,f,f \
+    perl ${ANNOVAR_DIR}/table_annovar.pl ${PROJECT}.merged.snp_vqsr.snp_only.vcf.gz -vcfinput -operation g,f,f,f,f,f,f \
         ${ANNOVAR_DIR}/humandb -buildver hg19 -out ${PROJECT}.merged.snp_vqsr.snp_only -nastring . -remove -otherinfo \
-        -protocol refGene,dbnsfp35c,clinvar_20190305,cosmic91_coding,cosmic91_noncoding,gnomad211_genome
-    perl ${ANNOVAR_DIR}/table_annovar.pl ${PROJECT}.merged.indel_vqsr.indel_only.vcf.gz -vcfinput -operation g,f,f,f,f,f \
+        -protocol refGene,avsnp150,dbnsfp35c,clinvar_20190305,cosmic91_coding,cosmic91_noncoding,gnomad211_genome
+    perl ${ANNOVAR_DIR}/table_annovar.pl ${PROJECT}.merged.indel_vqsr.indel_only.vcf.gz -vcfinput -operation g,f,f,f,f,f,f \
         ${ANNOVAR_DIR}/humandb -buildver hg19 -out ${PROJECT}.merged.indel_vqsr.indel_only -nastring . -remove -otherinfo \
-        -protocol refGene,dbnsfp35c,clinvar_20190305,cosmic91_coding,cosmic91_noncoding,gnomad211_genome
+        -protocol refGene,avsnp150,dbnsfp35c,clinvar_20190305,cosmic91_coding,cosmic91_noncoding,gnomad211_genome
     echo "### Annotated SNPs and Indels ### - END: $(date)"
 elif [ $GENOME_VERSION = "hg38" ]; then
     echo "### Annotated SNPs and Indels ### - START: $(date)"
-    perl ${ANNOVAR_DIR}/table_annovar.pl ${PROJECT}.merged.snp_vqsr.snp_only.vcf.gz -vcfinput -operation g,f,f,f,f,f \
+    perl ${ANNOVAR_DIR}/table_annovar.pl ${PROJECT}.merged.snp_vqsr.snp_only.vcf.gz -vcfinput -operation g,f,f,f,f,f,f \
         ${ANNOVAR_DIR}/humandb -buildver hg38 -out ${PROJECT}.merged.snp_vqsr.snp_only -nastring . -remove -otherinfo \
-        -protocol refGene,dbnsfp35c,clinvar_20190305,cosmic91_coding,cosmic91_noncoding,gnomad30_genome
-    perl ${ANNOVAR_DIR}/table_annovar.pl ${PROJECT}.merged.indel_vqsr.indel_only.vcf.gz -vcfinput -operation g,f,f,f,f,f \
+        -protocol refGene,avsnp150,dbnsfp35c,clinvar_20190305,cosmic91_coding,cosmic91_noncoding,gnomad30_genome
+    perl ${ANNOVAR_DIR}/table_annovar.pl ${PROJECT}.merged.indel_vqsr.indel_only.vcf.gz -vcfinput -operation g,f,f,f,f,f,f \
         ${ANNOVAR_DIR}/humandb -buildver hg38 -out ${PROJECT}.merged.indel_vqsr.indel_only -nastring . -remove -otherinfo \
-        -protocol refGene,dbnsfp35c,clinvar_20190305,cosmic91_coding,cosmic91_noncoding,gnomad30_genome
+        -protocol refGene,avsnp150,dbnsfp35c,clinvar_20190305,cosmic91_coding,cosmic91_noncoding,gnomad30_genome
     echo "### Annotated SNPs and Indels ### - END: $(date)"
 fi
 
