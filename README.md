@@ -1,4 +1,6 @@
-# Guide to WGS_WES_Pipeline
+# This pipeline is deprecated, not used, and not updated 
+
+# Guide to BAM_Variant_Pipeline
 
 - [Purpose](#purpose)
 - [How To Run](#how-to-run)
